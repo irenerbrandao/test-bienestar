@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Test Integral de Bienestar</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 20px; max-width: 700px; }
+  h1, h2 { color: #0073e6; }
+  .section-title { border-bottom: 2px solid #0073e6; margin-bottom: 10px; padding-bottom: 3px; }
+  .question { margin: 15px 0; }
+  label { display: block; margin: 5px 0; cursor: pointer; }
+  input[type="text"], input[type="email"], input[type="date"] { width: 100%; padding: 6px; box-sizing: border-box; margin-top: 5px; }
+  button { background-color: #0073e6; color: white; border: none; padding: 10px 20px; cursor: pointer; font-size: 1rem; }
+  button:hover { background-color: #005bb5; }
+</style>
+</head>
+<body>
+
+<h1>Test Integral de Bienestar</h1>
+<p><em>Este test está diseñado para descubrir qué necesita tu cuerpo y tu mente para funcionar en su mejor versión. Así podremos crear un plan de bienestar y suplementación preciso, efectivo y totalmente personalizado.</em></p>
+
+<form id="bienestarForm">
+
+  <div class="question">
+    <label><strong>▌ NOMBRE:</strong><input type="text" name="nombre" required></label>
+    <label><strong>▌ EDAD:</strong><input type="text" name="edad" required></label>
+    <label><strong>▌ EMAIL:</strong><input type="email" name="email" required></label>
+    <label><strong>▌ FECHA:</strong><input type="date" name="fecha" required></label>
+  </div>
+
+  <h2 class="section-title">▌ 1. ENERGÍA Y RENDIMIENTO</h2>
+
+  <div class="question">
+    <p>1. ¿Cómo te levantas por la mañana?</p>
+    <label><input type="radio" name="q1" value="Bien" required> Bien</label>
+    <label><input type="radio" name="q1" value="Cansado/a"> Cansado/a</label>
+    <label><input type="radio" name="q1" value="Muy cansado/a"> Muy cansado/a</label>
+    <label><input type="radio" name="q1" value="Exhausto/a"> Exhausto/a</label>
+  </div>
+
+  <div class="question">
+    <p>2. ¿Notas bajones de energía durante el día?</p>
+    <label><input type="radio" name="q2" value="No" required> No</label>
+    <label><input type="radio" name="q2" value="Mañana"> Mañana</label>
+    <label><input type="radio" name="q2" value="Tarde"> Tarde</label>
+    <label><input type="radio" name="q2" value="Varias veces"> Varias veces</label>
+  </div>
+
+  <div class="question">
+    <p>3. ¿Necesitas café para rendir?</p>
+    <label><input type="radio" name="q3" value="No" required> No</label>
+    <label><input type="radio" name="q3" value="1 café"> 1 café</label>
+    <label><input type="radio" name="q3" value="2-3 cafés"> 2--3 cafés</label>
+    <label><input type="radio" name="q3" value="Más de 3"> Más de 3</label>
+  </div>
+
+  <div class="question">
+    <p>4. ¿Cómo es tu sueño?</p>
+    <label><input type="radio" name="q4" value="Reparador" required> Reparador</label>
+    <label><input type="radio" name="q4" value="Me cuesta dormir"> Me cuesta dormir</label>
+    <label><input type="radio" name="q4" value="Despertares"> Despertares</label>
+    <label><input type="radio" name="q4" value="No Descanso"> No Descanso</label>
+  </div>
+
+  <div class="question">
+    <p>5. ¿Sientes que tienes energía suficiente para afrontar tus rutinas diarias?</p>
+    <label><input type="radio" name="q5" value="Siempre" required> Siempre</label>
+    <label><input type="radio" name="q5" value="La mayoría de días"> La mayoría de días</label>
+    <label><input type="radio" name="q5" value="A veces"> A veces</label>
+    <label><input type="radio" name="q5" value="Rara vez"> Rara vez</label>
+    <label><input type="radio" name="q5" value="Nunca"> Nunca</label>
+  </div>
+
+  <h2 class="section-title">▌ 2. ESTRÉS Y ESTADO DE ÁNIMO</h2>
+
+  <div class="question">
+    <p>6. ¿Cómo te notas emocionalmente?</p>
+    <label><input type="radio" name="q6" value="Bien" required> Bien</label>
+    <label><input type="radio" name="q6" value="Irritable"> Irritable</label>
+    <label><input type="radio" name="q6" value="Ansioso/a"> Ansioso/a</label>
+    <label><input type="radio" name="q6" value="Triste"> Triste</label>
+    <label><input type="radio" name="q6" value="Abatido/a"> Abatido/a</label>
+    <label><input type="radio" name="q6" value="Estresado"> Estresado</label>
+  </div>
+
+  <div class="question">
+    <p>7. ¿Duermes bien cuando estás estresado/a?</p>
+    <label><input type="radio" name="q7" value="Sí" required> Sí</label>
+    <label><input type="radio" name="q7" value="No"> No</label>
+    <label><input type="radio" name="q7" value="A veces"> A veces</label>
+  </div>
+
+  <div class="question">
+    <p>8. ¿Con qué frecuencia te sientes estresado/a?</p>
+    <label><input type="radio" name="q8" value="Nunca" required> Nunca</label>
+    <label><input type="radio" name="q8" value="Rara vez"> Rara vez</label>
+    <label><input type="radio" name="q8" value="A veces"> A veces</label>
+    <label><input type="radio" name="q8" value="Frecuentemente"> Frecuentemente</label>
+    <label><input type="radio" name="q8" value="Siempre"> Siempre</label>
+  </div>
+
+  <div class="question">
+    <p>9. ¿Sueles tener preocupaciones que afectan tu día a día?</p>
+    <label><input type="radio" name="q9" value="No" required> No</label>
+    <label><input type="radio" name="q9" value="Sí"> Sí</label>
+  </div>
+
+  <div class="question">
+    <p>10. ¿Tienes momentos de relajación o descanso satisfactorios?</p>
+    <label><input type="radio" name="q10" value="Siempre" required> Siempre</label>
+    <label><input type="radio" name="q10" value="La mayoría de veces"> La mayoría de veces</label>
+    <label><input type="radio" name="q10" value="Algunas veces"> Algunas veces</label>
+    <label><input type="radio" name="q10" value="Rara vez"> Rara vez</label>
+    <label><input type="radio" name="q10" value="Nunca"> Nunca</label>
+  </div>
+
+  <h2 class="section-title">▌ 3. ALIMENTACIÓN Y DIGESTIÓN</h2>
+
+  <div class="question">
+    <p>11. ¿Cómo calificarías tu dieta actual?</p>
+    <label><input type="radio" name="q11" value="Equilibrada" required> Equilibrada</label>
+    <label><input type="radio" name="q11" value="Poco equilibrada"> Poco equilibrada</label>
+    <label><input type="radio" name="q11" value="Desequilibrada"> Desequilibrada</label>
+  </div>
+
+  <div class="question">
+    <p>12. ¿Con qué frecuencia tienes problemas digestivos?</p>
+    <label><input type="radio" name="q12" value="Nunca" required> Nunca</label>
+    <label><input type="radio" name="q12" value="Rara vez"> Rara vez</label>
+    <label><input type="radio" name="q12" value="Algunas veces"> Algunas veces</label>
+    <label><input type="radio" name="q12" value="Frecuentemente"> Frecuentemente</label>
+  </div>
+
+  <div class="question">
+    <p>13. ¿Consumes alimentos procesados o ultraprocesados habitualmente?</p>
+    <label><input type="radio" name="q13" value="Sí" required> Sí</label>
+    <label><input type="radio" name="q13" value="No"> No</label>
+  </div>
+
+  <div class="question">
+    <p>14. ¿Bebes suficiente agua durante el día?</p>
+    <label><input type="radio" name="q14" value="Sí" required> Sí</label>
+    <label><input type="radio" name="q14" value="No"> No</label>
+  </div>
+
+  <div class="question">
+    <p>15. ¿Sufres de hinchazón abdominal?</p>
+    <label><input type="radio" name="q15" value="Sí" required> Sí</label>
+    <label><input type="radio" name="q15" value="No"> No</label>
+  </div>
+
+  <h2 class="section-title">▌ 4. ACTIVIDAD FÍSICA</h2>
+
+  <div class="question">
+    <p>16. ¿Realizas alguna actividad física semanal?</p>
+    <label><input type="radio" name="q16" value="Sí" required> Sí</label>
+    <label><input type="radio" name="q16" value="No"> No</label>
+  </div>
+
+  <div class="question">
+    <p>17. ¿Cuántos días por semana haces ejercicio?</p>
+    <label><input type="radio" name="q17" value="0" required> 0</label>
+    <label><input type="radio" name="q17" value="1-2"> 1-2</label>
+    <label><input type="radio" name="q17" value="3-4"> 3-4</label>
+    <label><input type="radio" name="q17" value="Más de 4"> Más de 4</label>
+  </div>
+
+  <div class="question">
+    <p>18. ¿Qué tipo de ejercicio realizas?</p>
+    <label><input type="radio" name="q18" value="Aeróbico" required> Aeróbico</label>
+    <label><input type="radio" name="q18" value="Fuerza"> Fuerza</label>
+    <label><input type="radio" name="q18" value="Flexibilidad"> Flexibilidad</label>
+    <label><input type="radio" name="q18" value="Mixto"> Mixto</label>
+    <label><input type="radio" name="q18" value="No realizo ejercicio"> No realizo ejercicio</label>
+  </div>
+
+  <h2 class="section-title">▌ 5. VIDA SOCIAL Y OCIO</h2>
+
+  <div class="question">
+    <p>19. ¿Cómo valorarías tu vida social?</p>
+    <label><input type="radio" name="q19" value="Muy buena" required> Muy buena</label>
+    <label><input type="radio" name="q19" value="Buena"> Buena</label>
+    <label><input type="radio" name="q19" value="Regular"> Regular</label>
+    <label><input type="radio" name="q19" value="Mala"> Mala</label>
+    <label><input type="radio" name="q19" value="Muy mala"> Muy mala</label>
+  </div>
+
+  <h2 class="section-title">▌ 6. SUEÑO Y DESCANSO</h2>
+
+  <div class="question">
+    <p>20. ¿Te cuesta recuperarte cuando te pones malo/a?</p>
+    <label><input type="radio" name="q20" value="No" required> No</label>
+    <label><input type="radio" name="q20" value="Depende del momento"> Depende del momento</label>
+    <label><input type="radio" name="q20" value="Tardo varios días"> Tardo varios días</label>
+    <label><input type="radio" name="q20" value="Tardo más de 1 semana"> Tardo más de 1 semana</label>
+  </div>
+
+  <h2 class="section-title">▌ 7. SISTEMA INMUNOLÓGICO</h2>
+
+  <div class="question">
+    <p>21. ¿Con qué frecuencia te resfrías o estás enfermo/a?</p>
+    <label><input type="radio" name="q21" value="Nunca" required> Nunca</label>
+    <label><input type="radio" name="q21" value="Rara vez"> Rara vez</label>
+    <label><input type="radio" name="q21" value="Algunas veces"> Algunas veces</label>
+    <label><input type="radio" name="q21" value="Frecuentemente"> Frecuentemente</label>
+  </div>
+
+  <div class="question">
+    <p>22. ¿Sientes debilidad en las defensas?</p>
+    <label><input type="radio" name="q22" value="Sí" required> Sí</label>
+    <label><input type="radio" name="q22" value="No"> No</label>
+  </div>
+
+  <h2 class="section-title">▌ 8. PIEL, CABELLO Y UÑAS</h2>
+
+  <div class="question">
+    <p>23. ¿Cómo describirías el estado de tu piel?</p>
+    <label><input type="radio" name="q23" value="Normal" required> Normal</label>
+    <label><input type="radio" name="q23" value="Seca"> Seca</label>
+    <label><input type="radio" name="q23" value="Grasa"> Grasa</label>
+    <label><input type="radio" name="q23" value="Mixta"> Mixta</label>
+    <label><input type="radio" name="q23" value="Sensible"> Sensible</label>
+  </div>
+
+  <div class="question">
+    <p>24. ¿Con qué frecuencia tienes problemas en la piel?</p>
+    <label><input type="radio" name="q24" value="Nunca" required> Nunca</label>
+    <label><input type="radio" name="q24" value="Rara vez"> Rara vez</label>
+    <label><input type="radio" name="q24" value="Algunas veces"> Algunas veces</label>
+    <label><input type="radio" name="q24" value="Frecuentemente"> Frecuentemente</label>
+  </div>
+
+  <div class="question">
+    <p>25. ¿Tienes caída de cabello?</p>
+    <label><input type="radio" name="q25" value="Sí" required> Sí</label>
+    <label><input type="radio" name="q25" value="No"> No</label>
+  </div>
+
+  <div class="question">
+    <p>26. ¿Sueles notar alguno de estos síntomas en tu piel?</p>
+    <label><input type="checkbox" name="q26" value="Irritación frecuente"> Irritación frecuente</label>
+    <label><input type="checkbox" name="q26" value="Dermatitis o eccemas"> Dermatitis o eccemas</label>
+    <label><input type="checkbox" name="q26" value="Picor o sensación de quemazón"> Picor o sensación de quemazón</label>
+    <label><input type="checkbox" name="q26" value="Enrojecimiento habitual"> Enrojecimiento habitual</label>
+    <label><input type="checkbox" name="q26" value="Zonas muy resecas o descamación"> Zonas muy resecas o descamación</label>
+    <label><input type="checkbox" name="q26" value="Ninguno de los anteriores"> Ninguno de los anteriores</label>
+  </div>
+
+  <div class="question">
+    <p>27. ¿En qué zonas notas estos síntomas con más frecuencia?</p>
+    <label><input type="checkbox" name="q27" value="Cara"> Cara</label>
+    <label><input type="checkbox" name="q27" value="Manos"> Manos</label>
+    <label><input type="checkbox" name="q27" value="Cuero cabelludo"> Cuero cabelludo</label>
+    <label><input type="checkbox" name="q27" value="Codos/Rodillas"> Codos/Rodillas</label>
+    <label><input type="checkbox" name="q27" value="Generalizado"> Generalizado</label>
+    <label><input type="checkbox" name="q27" value="Ninguna"> Ninguna</label>
+  </div>
+
+  <h2 class="section-title">▌ 9. HISTORIA CLÍNICA</h2>
+
+  <div class="question">
+    <p>28. ¿Tienes actualmente diagnosticada alguna patología crónica o aguda?:</p>
+    <label><input type="radio" name="q28" value="Sí" required> Sí</label>
+    <label><input type="radio" name="q28" value="No"> No</label>
+    <label>¿Cuál/es: <input type="text" name="q28_text"></label>
+  </div>
+
+  <div class="question">
+    <p>29. ¿Tomas alguna medicación?</p>
+    <label><input type="radio" name="q29" value="Sí" required> Sí</label>
+    <label><input type="radio" name="q29" value="No"> No</label>
+    <label>¿Cuál/es: <input type="text" name="q29_text"></label>
+  </div>
+
+  <button type="submit">Enviar Test</button>
+
+</form>
+
+<script>
+  document.getElementById('bienestarForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('Gracias por completar el test. Por favor, envía las respuestas para análisis.');
+    // Aquí puedes agregar código para enviar los datos por email, almacenarlos o tratarlos
+  });
+</script>
+
+</body>
+</html>
